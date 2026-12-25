@@ -2,7 +2,7 @@
 
 Contrôle continu, Vision par ordinateur et OpenCV, Master 2 IABD (Ascencia Keyce), 2026-2027.
 
-**Auteur :DAKITSE-BENISSAN Armel
+Auteur :DAKITSE-BENISSAN Armel
 
 ## Objectif
 Détecter un document filmé avec un mobile, redresser sa perspective, supprimer les ombres, segmenter les caractères et les reconnaître par apprentissage automatique.
