@@ -1,0 +1,61 @@
+{
+    "projet": 4,
+    "smartdoc": {
+        "videos": 150,
+        "verites_terrain_xml": 150,
+        "temoins": [
+            {
+                "fichier": "testDataset/background01/datasheet001.avi",
+                "resolution": [
+                    1920,
+                    1080
+                ],
+                "images": 235,
+                "sha256": "e408f606a404fc63"
+            },
+            {
+                "fichier": "testDataset/background01/datasheet002.avi",
+                "resolution": [
+                    1920,
+                    1080
+                ],
+                "images": 199,
+                "sha256": "0c6c2ff6e1792f7c"
+            },
+            {
+                "fichier": "testDataset/background01/datasheet003.avi",
+                "resolution": [
+                    1920,
+                    1080
+                ],
+                "images": 210,
+                "sha256": "0d359e1095879063"
+            },
+            {
+                "fichier": "testDataset/background01/datasheet004.avi",
+                "resolution": [
+                    1920,
+                    1080
+                ],
+                "images": 201,
+                "sha256": "cbb8e1bb68b59fd4"
+            },
+            {
+                "fichier": "testDataset/background01/datasheet005.avi",
+                "resolution": [
+                    1920,
+                    1080
+                ],
+                "images": 235,
+                "sha256": "f8a64b8f22027c2a"
+            }
+        ]
+    },
+    "mnist": {
+        "images": 70000,
+        "taille": "28x28",
+        "classes": 10,
+        "moyenne_pixels": 33.39,
+        "sha256": "5b92582eb909c82a"
+    }
+}
